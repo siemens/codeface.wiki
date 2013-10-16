@@ -1,0 +1,11 @@
+== Design and Architecture ==
+* [[ArchitectureOverview|Architecture Overview]]
+* [[InstallationNotes|Installation notes]] for Codeface
+
+== Development and Debugging ==
+* Notes on [[HowToCommit|how to structure commits]]
+* [[StyleGuideForR|Style guide for R code]]
+* [[Logging|Guide for logging and log levels in R and python]]
+* [[InteractiveDebugging|A quick guide to interactive R debugging]]
+* [[PerformanceAnalysis|Notes on performance analysis]]
+* How to properly use [[CopyrightHeaders|copyright headers]]
