@@ -18,3 +18,8 @@ Please follow google's style guide for R (see ​http://google-styleguide.google
 
 # Style Guide for Python
 Use the standard conventions outlined on python.org
+
+# Style guide for mysql
+Please perform all changes to the data model with mysql-workbench >= 6. Previous versions lead to differences in the generated SQL script (`codeface_datamodel.sql`), which makes tracking changes hard.
+
+To commit a change, please add both, the differences in the binary and the changes to the SQL script, to the commit. This way, we keep track of the actual content of the changes that are not visible in the binary model alone.
