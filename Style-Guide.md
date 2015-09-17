@@ -22,6 +22,11 @@ Please follow google's style guide for python (see ​https://google-styleguide.
 
 * The Queen's English (in her role as Queen of Great Britain, not of the oversee dominions) is preferred over new-world variants. 
 
+## Common mistakes
+* Inconsistent use of spaces and tabs
+* CamelCase for function names
+* Stray space around parentheses
+
 # Style guide for mysql
 Please perform all changes to the data model with mysql-workbench >= 6. Previous versions lead to differences in the generated SQL script (`codeface_datamodel.sql`), which makes tracking changes hard.
 
