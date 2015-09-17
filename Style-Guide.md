@@ -17,7 +17,10 @@ Please follow google's style guide for R (see ​http://google-styleguide.google
 * Using loooooooooong lines with >>> 80 chars. 
 
 # Style Guide for Python
-Use the standard conventions outlined on python.org
+## Basic rules
+Please follow google's style guide for python (see ​https://google-styleguide.googlecode.com/svn/trunk/pyguide.html), except in the following cases:
+
+* The Queen's English (in her role as Queen of Great Britain, not of the oversee dominions) is preferred over new-world variants. 
 
 # Style guide for mysql
 Please perform all changes to the data model with mysql-workbench >= 6. Previous versions lead to differences in the generated SQL script (`codeface_datamodel.sql`), which makes tracking changes hard.
