@@ -4,7 +4,7 @@ Please follow google's style guide for R (see ​http://google-styleguide.google
 
 * Function names are of the form `do.something.stupid`, not `DoSomesthingStupid`
 * Constants are of the form `A.SUPER.CONSTANT`, not `kASuperConstant`
-* Indentation depth is four spaces (ESS default) instead of two
+* Indentation depth of four spaces is also okay, we're not religious about that. As long as it's spaces and not tabs.
 * Comments on the same line as source codes start with a single hash sign (`#`); comments on an own line start with two hash signs (`##`). Rationale: ​ftp://ftp.stat.math.ethz.ch/ESS/ESS_html-o/ess_7.html#SEC54
 * General function comments (scope, parameters, return values) should be placed on top of the function, not inside it.
 * The Queen's English (in her role as Queen of Great Britain, not of the oversee dominions) is preferred over new-world variants. 
