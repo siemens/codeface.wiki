@@ -6,6 +6,7 @@
  * Then follows an empty line
  * Then follows the signed-off tags, see the example. 
 * Configure git to use your complete name, not your username.
+* Use present tense for commit messages
 * Don't commit incremental development, that is, half-baked, not working code. Please work until a change is complete, and then make one commit. Naturally, you will need to fix bugs in later commits, this is no problem.
 * Sign off your changes. This is required for legal reasons, and to give correct attribution to contributions.
 * When you introduce new files, please make sure they have a correct copyright header.
@@ -23,3 +24,4 @@ Here's an example commit message in the expected form:
 > projects).
 >     
 > Signed-off-by: Wolfgang Mauerer <wolfgang.mauerer@siemens.com>
+> Reviewed-by: Hans Huber <hans@hubercorp.com>
