@@ -95,6 +95,6 @@ In order to restart the VM after shutdown use:
 
     % vagrant up
 
-In order to remove or reset the VM, use the `destroy` command. The next `up` following a destroy will then restart the provisioning process.
+In order to remove or reset the VM, use the `destroy` command. The next `up` following a `destroy` will then restart the provisioning process.
 
     % vagrant destroy --force
