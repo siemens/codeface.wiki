@@ -5,14 +5,14 @@ When using Vagrant, you have the choice between two different backends, LXC and 
 ## 1) Getting started
 Grab a fresh copy of codeface:
 
-    % git clone https://github.com/siemens/codeface.git
-    % cd codeface
+    git clone https://github.com/siemens/codeface.git
+    cd codeface
 
 Alternatively, if you already have a copy of codeface, update it:
 
-    % cd codeface
-    % git checkout master
-    % git pull
+    cd codeface
+    git checkout master
+    git pull
 
 Should the last command fail, delete your copy and restart this step.
 
@@ -21,7 +21,7 @@ Should the last command fail, delete your copy and restart this step.
 ### a) Vagrant with VirtualBox
 For Debian based distributions, install the following packages:
 
-    % sudo apt-get install virtualbox virtualbox-dkms vagrant
+    sudo apt-get install virtualbox virtualbox-dkms vagrant
 
 For other distributions, install VirtualBox and Vagrant from the corresponding repositories. Ensure that the VirtualBox kernel modules are loaded.
 
@@ -32,11 +32,11 @@ If necessary, edit the settings for `vbox.memory` and `vbox.cpus` in the `Vagran
 ### b) Vagrant with LXC
 For Debian based distributions, install the following packages:
 
-    % sudo apt-get install lxc vagrant vagrant-lxc
+    sudo apt-get install lxc vagrant vagrant-lxc
 
 For other distributions, install LXC and Vagrant from the corresponding repositories. Afterwards install the LXC plugin for Vagrant:
 
-    % vagrant plugin install vagrant-lxc
+    vagrant plugin install vagrant-lxc
 
 In order to get LXC containers with functioning networking, a couple of configuration files must be created:
 
@@ -64,11 +64,11 @@ In order to get LXC containers with functioning networking, a couple of configur
 Finally enable all LXC related services:
 
 
-    $ systemctl enable lxc.service
-    $ systemctl enable lxc-net.service
-    $ systemctl enaböe lxc-auto.service
-    $ systemctl start lxc.service
-    $ systemctl start lxc-net.service
+    sudo systemctl enable lxc.service
+    sudo systemctl enable lxc-net.service
+    sudo systemctl enable lxc-auto.service
+    sudo systemctl start lxc.service
+    sudo systemctl start lxc-net.service
 
 LXC will require that your user is in the `sudo` group as creating and managing a container requires root privileges.
 
