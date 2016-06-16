@@ -32,7 +32,7 @@ If necessary, edit the settings for `vbox.memory` and `vbox.cpus` in the `Vagran
 ### b) Vagrant with LXC
 For Debian based distributions, install the following packages:
 
-    sudo apt-get install lxc vagrant vagrant-lxc
+    sudo apt-get install lxc vagrant vagrant-lxc redir
 
 For other distributions, install LXC and Vagrant from the corresponding repositories. Afterwards install the LXC plugin for Vagrant:
 
